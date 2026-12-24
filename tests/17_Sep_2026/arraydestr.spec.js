@@ -7,5 +7,6 @@ test('tc02', async ({})=>{
     const [name, Agent, role, tool, langu]= arr
 
     console.log(name);
+    console.log(langu)
     console.log(role)
 })
